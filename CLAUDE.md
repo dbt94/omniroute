@@ -2,6 +2,11 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
+> **Model link:** This repo is a *body* of **MasterModel.bd** (a project-agnostic AI-development
+> system: head, rules, skills, agents, guards). See [`MODEL-LINK.md`](MODEL-LINK.md)
+> for how the Model serves this project and the learning loop — generic patterns flow back to the
+> Model (via `model-contribution`); project-private data stays here.
+
 ## Quick Start
 
 ```bash
