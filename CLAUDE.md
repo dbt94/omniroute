@@ -1,3 +1,10 @@
+<!-- MODEL-BODY: MasterModel.bd -->
+> **🧭 Model-Body:** Dieses Repo ist ein **Body** von `MasterModel.bd` — einem projekt-agnostischen
+> AI-Entwicklungs-System (Kopf/Regeln/Skills/Agenten/Guards). Dessen Regeln, Skills, Guards und die
+> Lern-Schleife (Muster ins Model, Fall bleibt hier) gelten auch hier. Im Model ist OmniRoute als
+> **zentraler LLM-Endpunkt** verdrahtet (Skill `llm-gateway`).
+> Details: [`.claude/MODEL-LINK.md`](.claude/MODEL-LINK.md) — `@.claude/MODEL-LINK.md`
+
 # CLAUDE.md
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
