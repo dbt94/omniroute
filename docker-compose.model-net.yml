@@ -1,0 +1,35 @@
+# Override: hängt OmniRoute an das geteilte Self-Host-Netz `model-net`, damit andere Bodies
+# (z. B. die 1n8n-Speiche) den Gateway als http://omniroute:20128 erreichen.
+#
+# Einmalig:  docker network create model-net
+# Start:     docker compose -f docker-compose.yml -f docker-compose.model-net.yml --profile base up -d
+#
+# Die Gateway-Services bleiben zusätzlich im Default-Netz (Erreichbarkeit von `redis`).
+# Alias `omniroute` ist redundant zum Service-Namen, macht die URL aber explizit stabil.
+
+networks:
+  model-net:
+    external: true
+    name: model-net
+
+services:
+  omniroute-base:
+    networks:
+      default: {}
+      model-net:
+        aliases: [omniroute]
+  omniroute-web:
+    networks:
+      default: {}
+      model-net:
+        aliases: [omniroute]
+  omniroute-cli:
+    networks:
+      default: {}
+      model-net:
+        aliases: [omniroute]
+  omniroute-host:
+    networks:
+      default: {}
+      model-net:
+        aliases: [omniroute]
